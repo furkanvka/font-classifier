@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+
+# Data
+data/font
+data/dataset
